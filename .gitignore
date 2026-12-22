@@ -1,0 +1,9 @@
+.obsidian/workspace*
+.obsidian/hotkeys.json
+.obsidian/appearance.json
+.obsidian/graph.json
+.obsidian/plugins/*/data.json
+*.exe
+*.crdownload
+*.zip
+*.iso
